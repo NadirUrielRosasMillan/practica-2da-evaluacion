@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background,
                 ) {
-                    com.example.moises.ui.login.LoginScreen()
+                    com.example.moises.ui.pokedex.PokedexScreen()
                 }
             }
         }
